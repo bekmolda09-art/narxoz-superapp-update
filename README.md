@@ -1,7 +1,7 @@
 
 # Narxoz Super App
 
-HACK-NARXOZ · Digital Campus
+HACK-NARXOZ · Inclusive Tech
 
 Студент тапсырма тапсыруға кезекке жазылады, аудиторияға баратын жолды қарайды және емтиханнан қанша балл керек екенін есептейді.
 
